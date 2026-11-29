@@ -1,0 +1,4 @@
+interface:
+  display_name: "Game Idea Pitch"
+  short_description: "Pitch games with a tiny playable HTML demo"
+  default_prompt: "Use $game-idea-pitch to check the palette, asset style, camera, and story/flow brief, ask for missing inputs, then make a self-contained playable HTML pitch with diagrams and about ten sentences."
